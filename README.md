@@ -3,11 +3,11 @@
 <h3 align="center">I'm an undergraduate at Uva Wellassa University of Sri Lanka</h3>
 <img align="right" alt="Coding" width="450" src="https://cdn.dribbble.com/users/2459439/screenshots/5314041/gamerpeople1_3.gif">
 
-<p align="left"> 
+<!-- <p align="left"> 
   <a href="https://twitter.com/" target="blank">
     <img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" />
   </a> 
-</p>
+</p> -->
 
 🔭 I’m currently following BSc(Hons) in Computer Science and Technology
 

@@ -1,77 +1,79 @@
-<p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
-<h1 align="center">Hi 👋, I'm Sithija Deshan</h1>
-<h3 align="center">I'm an undergraduate at Uva Wellassa University of Sri Lanka</h3>
-<img align="right" alt="Coding" width="450" src="https://cdn.dribbble.com/users/2459439/screenshots/5314041/gamerpeople1_3.gif">
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F8A800&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sithija+Kumarasinghe;Full+Stack+Engineer+%7C+AWS+Certified;Building+cloud-native+systems" alt="Typing SVG" />
+</h1>
 
-<!-- <p align="left"> 
-  <a href="https://twitter.com/" target="blank">
-    <img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" />
-  </a> 
-</p> -->
-
-🔭 I’m currently following BSc(Hons) in Computer Science and Technology
-
-🌱 I’m currently learning Spring Boot, AWS
-
-💬 Ask me about Java, PHP
-
-📫 How to reach me : kumarasinghesithija@gmail.com
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/sithija-d-kumarasinghe-3b3723219/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sithija d. kumarasinghe" height="30" width="40" />
-  </a>
-  <a href="https://fb.com/sithija-d-kumarasinghe" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sithija d. kumarasinghe" height="30" width="40" />
-  </a>
+<p align="center">
+  <a href="www.linkedin.com/in/sithija-d-kumarasinghe-3b3723219"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://medium.com/@kumarasinghesithija"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="mailto:kumarasinghesithija@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-  </a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> 
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> 
-  </a> 
-</p>
+### 🧑‍💻 About Me
+
+I'm a Full Stack Engineer who builds production-grade systems on AWS. My work spans the full stack, architecting GraphQL APIs with AppSync, designing DynamoDB single-table models, and shipping Next.js frontends. I also have a strong passion for Java and Spring Boot, enjoying the structure and depth they bring to backend development. I enjoy the intersection of backend design and cloud infrastructure, particularly around serverless and containerised workloads on ECS.
+
+- 🏢 &nbsp; Associate Software Engineer @ **Qriomatrix Technologies**
+- ☁️ &nbsp; **AWS Certified Solutions Architect – Associate** | **AWS Cloud Practitioner**
+- 🎓 &nbsp; BSc (Hons) Computer Science & Technology — Uva Wellassa University (GPA: 3.68, Dean's List)
+- 📍 &nbsp; Sri Lanka
+- ✍️ &nbsp; I write about AWS on [Medium](https://medium.com/@kumarasinghesithija)
 
 ---
 
+### 🛠️ Tech Stack
 
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frontend**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Cloud**
+
+![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![AWS AppSync](https://img.shields.io/badge/AppSync-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS ECS](https://img.shields.io/badge/ECS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+**Infrastructure & Tools**
+
+![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Aurora RDS](https://img.shields.io/badge/Aurora_RDS-527FFF?style=flat-square&logo=amazonaws&logoColor=white)
+
+---
+
+### 🏅 Certifications
+
+<a href="https://www.credly.com/badges/0f9653a4-920e-46a9-9eb5-fbfc67db66fd">
+  <img src="https://img.shields.io/badge/AWS_Solutions_Architect-Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</a>
+<a href="https://www.credly.com/badges/85a03e25-6aab-4937-8655-b95c2ed4d6c2">
+  <img src="https://img.shields.io/badge/AWS_Cloud_Practitioner-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</a>
+
+---
+
+### 📌 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🏥 [AyurCare](https://github.com/SithijaDeshan/AyurCare.git) | Clinical management system with ML-based patient categorization & payment gateway | Spring Boot, React, MySQL, AWS S3 |
+| 💱 [CurrencyMate](https://github.com/SithijaDeshan/currency_microservices.git) | Microservices-based currency exchange system with Dockerized services | Spring Boot, Spring Cloud, Docker |
+| 🧩 [FrontFusion](https://github.com/SithijaDeshan/MFE-Project.git) | Microfrontends architecture with CI/CD pipeline and CDN delivery | React, Vue, Module Federation, AWS CloudFront |
 

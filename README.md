@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <a href="www.linkedin.com/in/sithija-d-kumarasinghe-3b3723219"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sithija-d-kumarasinghe-3b3723219/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://medium.com/@kumarasinghesithija"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
   <a href="mailto:kumarasinghesithija@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
@@ -16,9 +16,10 @@ I'm a Full Stack Engineer who builds production-grade systems on AWS. My work sp
 
 - 🏢 &nbsp; Associate Software Engineer @ **Qriomatrix Technologies**
 - ☁️ &nbsp; **AWS Certified Solutions Architect – Associate** | **AWS Cloud Practitioner**
-- 🎓 &nbsp; BSc (Hons) Computer Science & Technology — Uva Wellassa University (GPA: 3.68, Dean's List)
+- 🎓 &nbsp; BSc (Hons) Computer Science & Technology — Uva Wellassa University
 - 📍 &nbsp; Sri Lanka
 - ✍️ &nbsp; I write about AWS on [Medium](https://medium.com/@kumarasinghesithija)
+- 📧 &nbsp; Reach me at: [kumarasinghesithija@gmail.com](mailto:kumarasinghesithija@gmail.com)
 
 ---
 
